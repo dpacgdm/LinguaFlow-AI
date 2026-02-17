@@ -1,0 +1,107 @@
+# Xcode
+#
+# gitignore contributors: remember to update Global/Xcode.gitignore, Objective-C.gitignore & Swift.gitignore
+
+## User settings
+xcuserdata/
+
+## Xcode
+#
+*.xcodeproj
+*.xcworkspace
+xcuserdata
+*.xccheckout
+*.xcscmblueprint
+
+## Build generated
+build/
+DerivedData/
+
+## Various settings
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata
+
+## CocoaPods
+#
+# We recommend against adding the Pods directory to your .gitignore. However
+# you should disable analysis of your project in the project settings, and
+# instead use the Podfile.lock to ensure the Pods version is consistent.
+# Pods/
+
+## Carthage
+#
+# Add this line if you want to avoid checking in source code from Carthage dependencies.
+# Carthage/Checkouts
+
+## Swift Package Manager
+#
+# Dependencies
+# Package.resolved
+
+# CocoaPods
+#
+# We recommend against adding the Pods directory to your .gitignore; however
+# you should disable analysis of your project in the project settings, and
+# instead use the Podfile.lock to ensure the Pods version is consistent.
+Pods/
+
+# CocoaPods
+/vendor/bundle/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Thumbnails
+._*
+
+# Xcode
+*.xcworkspace
+!default.xcworkspace
+
+# Xcode Private settings
+xcuserdata/
+*.xcuserstate
+
+# CocoaPods
+Pods/
+
+# Fastlane
+fastlane/test_output
+
+# Code Injection
+# After new code Injection keys aren't in the repo, add them in your user info: ~/Documents/Developer/Shared/Code%20Injection/CodeInjection.yml
+
+# Env
+.env
+.env.*
+
+# Test
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Keychain (if storing credentials - add to .gitignore if sensitive)
+# *.keychain
